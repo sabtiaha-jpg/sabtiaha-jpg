@@ -1,16 +1,17 @@
-## Hi there 👋
+About Me
 
-<!--
-**sabtiaha-jpg/sabtiaha-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Computer Engineering student who enjoys building practical and creative tech solutions. I’m especially interested in how software and design come together to create smooth and meaningful user experiences.
 
-Here are some ideas to get you started:
+I like working on projects that combine problem-solving with creativity, whether it’s in web development, AI, or system-level programming. I’m also interested in UI/UX design and front-end development, where I can focus on building clean and user-friendly interfaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Studying Computer Engineering at Birzeit University
+📍 Based in Ramallah
+🌍 Languages: English (Native), Arabic (Fluent)
+💡 Interested in AI, Front-End Development, UI/UX Design, and Software Engineering
+
+Technical Skills
+
+Programming: C, Python, Java, SQL
+Web Development: HTML, CSS, JavaScript, basic frameworks 
+Concepts: Data Structures, Algorithms, Databases, Computer Architecture, Networking, Real-Time Systems
+Tools: Git, GitHub, Linux, VS Code, MATLAB
